@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ToolCribV4.Web.DB/ToolCribV4.Web.DB.sqlproj" Id="a6c1cde5-2113-4c4d-9bd0-d40bfb759424">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="ToolCribV4.Web.Models/ToolCribV4.Web.Models.csproj" Id="324414b4-fc20-4fb9-820a-daf3de931941" />
+</Solution>

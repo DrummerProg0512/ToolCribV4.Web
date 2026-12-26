@@ -1,0 +1,233 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <Name>ToolCribV4.Web.DB</Name>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectVersion>4.1</ProjectVersion>
+    <ProjectGuid>{a6c1cde5-2113-4c4d-9bd0-d40bfb759424}</ProjectGuid>
+    <DSP>Microsoft.Data.Tools.Schema.Sql.Sql170DatabaseSchemaProvider</DSP>
+    <OutputType>Database</OutputType>
+    <RootPath>
+    </RootPath>
+    <RootNamespace>ToolCribV4.Web.DB</RootNamespace>
+    <AssemblyName>ToolCribV4.Web.DB</AssemblyName>
+    <ModelCollation>1033,CI</ModelCollation>
+    <DefaultFileStructure>BySchemaAndSchemaType</DefaultFileStructure>
+    <DeployToDatabase>True</DeployToDatabase>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <TargetLanguage>CS</TargetLanguage>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <SqlServerVerification>False</SqlServerVerification>
+    <IncludeCompositeObjects>True</IncludeCompositeObjects>
+    <TargetDatabaseSet>True</TargetDatabaseSet>
+    <DefaultCollation>SQL_Latin1_General_CP1_CI_AS</DefaultCollation>
+    <DefaultFilegroup>PRIMARY</DefaultFilegroup>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>False</TreatWarningsAsErrors>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">11.0</VisualStudioVersion>
+    <!-- Default to the v11.0 targets path if the targets file for the current VS version is not found -->
+    <SSDTExists Condition="Exists('$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets')">True</SSDTExists>
+    <VisualStudioVersion Condition="'$(SSDTExists)' == ''">11.0</VisualStudioVersion>
+  </PropertyGroup>
+  <Import Condition="'$(SQLDBExtensionsRefPath)' != ''" Project="$(SQLDBExtensionsRefPath)\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <Import Condition="'$(SQLDBExtensionsRefPath)' == ''" Project="$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <ItemGroup>
+    <Folder Include="Properties" />
+    <Folder Include="dbo\" />
+    <Folder Include="dbo\Tables\" />
+    <Folder Include="dbo\Stored Procedures\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Build Include="dbo\Tables\TOOL_LOAN.sql" />
+    <Build Include="dbo\Tables\STOCK_THRESHOLD.sql" />
+    <Build Include="dbo\Tables\LOW_STOCK_ALERT.sql" />
+    <Build Include="dbo\Tables\INVENTORY_MOVEMENT.sql" />
+    <Build Include="dbo\Tables\INVENTORY_MOVEMENT_TYPE.sql" />
+    <Build Include="dbo\Tables\REQUEST_STATUS.sql" />
+    <Build Include="dbo\Tables\REQUEST_STATUS_HISTORY.sql" />
+    <Build Include="dbo\Tables\TOOL_CONDITION_HISTORY.sql" />
+    <Build Include="dbo\Tables\TOOL_CONDITION_ATTACHMENT.sql" />
+    <Build Include="dbo\Tables\ACQUISITION_LAYER.sql" />
+    <Build Include="dbo\Tables\LAYER_BALANCE.sql" />
+    <Build Include="dbo\Tables\MOVEMENT_COST_ALLOCATION.sql" />
+    <Build Include="dbo\Tables\LAYER_VALUE_ADJUSTMENT.sql" />
+    <Build Include="dbo\Tables\USER.sql" />
+    <Build Include="dbo\Tables\MATERIAL_REQUEST_STATUS.sql" />
+    <Build Include="dbo\Tables\MATERIAL_REQUEST.sql" />
+    <Build Include="dbo\Tables\MATERIAL_REQUEST_LINE.sql" />
+    <Build Include="dbo\Tables\USER_AFFILIATION.sql" />
+    <Build Include="dbo\Tables\ORG_UNIT.sql" />
+    <Build Include="dbo\Tables\MATERIAL_REQUEST_STATUS_HISTORY.sql" />
+    <Build Include="dbo\Tables\REPORTING_ASSIGNMENT.sql" />
+    <Build Include="dbo\Tables\APPROVAL_DELEGATION.sql" />
+    <Build Include="dbo\Tables\VENDOR_CONTACT_POINT.sql" />
+    <Build Include="dbo\Tables\APPROVAL_POLICY.sql" />
+    <Build Include="dbo\Tables\VENDOR_ADDRESS.sql" />
+    <Build Include="dbo\Tables\APPROVAL_RULE.sql" />
+    <Build Include="dbo\Tables\APPLICATION_ROLE.sql" />
+    <Build Include="dbo\Tables\USER_ROLE.sql" />
+    <Build Include="dbo\Tables\REQUEST.sql" />
+    <Build Include="dbo\Tables\APPROVAL_STEP.sql" />
+    <Build Include="dbo\Tables\CATEGORY.sql" />
+    <Build Include="dbo\Tables\ITEM_TYPE.sql" />
+    <Build Include="dbo\Tables\BRAND.sql" />
+    <Build Include="dbo\Tables\CATALOG_ITEM.sql" />
+    <Build Include="dbo\Tables\VENDOR.sql" />
+    <Build Include="dbo\Tables\VENDOR_ITEM.sql" />
+    <Build Include="dbo\Tables\ITEM_COST_HISTORY.sql" />
+    <Build Include="dbo\Tables\REQUEST_LINE.sql" />
+    <Build Include="dbo\Tables\FILE_METADATA.sql" />
+    <Build Include="dbo\Tables\REQUEST_ATTACHMENT.sql" />
+    <Build Include="dbo\Tables\CATALOG_ITEM_ATTACHMENT.sql" />
+    <Build Include="dbo\Tables\LOCATION.sql" />
+    <Build Include="dbo\Tables\INVENTORY_BALANCE.sql" />
+    <Build Include="dbo\Tables\SERIALIZED_TOOL.sql" />
+    <Build Include="dbo\Stored Procedures\sp_REPORTING_ASSIGNMENT_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_REPORTING_ASSIGNMENT_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_REPORTING_ASSIGNMENT_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_REQUEST_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_REQUEST_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_REQUEST_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_REQUEST_ATTACHMENT_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_REQUEST_ATTACHMENT_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_REQUEST_ATTACHMENT_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_REQUEST_LINE_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_REQUEST_LINE_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_REQUEST_LINE_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_REQUEST_STATUS_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_REQUEST_STATUS_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_REQUEST_STATUS_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_REQUEST_STATUS_HISTORY_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_SERIALIZED_TOOL_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_SERIALIZED_TOOL_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_SERIALIZED_TOOL_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_STOCK_THRESHOLD_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_STOCK_THRESHOLD_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_STOCK_THRESHOLD_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_TOOL_CONDITION_ATTACHMENT_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_TOOL_CONDITION_ATTACHMENT_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_TOOL_CONDITION_ATTACHMENT_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_TOOL_CONDITION_HISTORY_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_TOOL_LOAN_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_TOOL_LOAN_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_TOOL_LOAN_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_USER_AFFILIATION_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_USER_AFFILIATION_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_USER_AFFILIATION_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_USER_ROLE_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_USER_ROLE_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_USER_ROLE_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_VENDOR_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_VENDOR_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_VENDOR_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_VENDOR_ADDRESS_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_VENDOR_ADDRESS_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_VENDOR_ADDRESS_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_VENDOR_CONTACT_POINT_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_VENDOR_CONTACT_POINT_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_VENDOR_CONTACT_POINT_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_VENDOR_ITEM_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_VENDOR_ITEM_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_VENDOR_ITEM_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_USER_AuthenticationLookup.sql" />
+    <Build Include="dbo\Stored Procedures\sp_USER_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_USER_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_USER_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_ACQUISITION_LAYER_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_ACQUISITION_LAYER_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_APPLICATION_ROLE_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_APPLICATION_ROLE_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_APPLICATION_ROLE_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_APPROVAL_DELEGATION_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_APPROVAL_DELEGATION_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_APPROVAL_DELEGATION_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_APPROVAL_POLICY_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_APPROVAL_POLICY_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_APPROVAL_POLICY_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_APPROVAL_RULE_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_APPROVAL_RULE_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_APPROVAL_RULE_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_APPROVAL_STEP_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_APPROVAL_STEP_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_APPROVAL_STEP_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_BRAND_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_BRAND_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_BRAND_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_CATALOG_ITEM_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_CATALOG_ITEM_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_CATALOG_ITEM_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_CATALOG_ITEM_ATTACHMENT_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_CATALOG_ITEM_ATTACHMENT_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_CATALOG_ITEM_ATTACHMENT_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_CATEGORY_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_CATEGORY_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_CATEGORY_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_FILE_METADATA_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_FILE_METADATA_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_FILE_METADATA_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_INVENTORY_BALANCE_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_INVENTORY_BALANCE_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_INVENTORY_BALANCE_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_INVENTORY_MOVEMENT_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_INVENTORY_MOVEMENT_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_INVENTORY_MOVEMENT_TYPE_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_INVENTORY_MOVEMENT_TYPE_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_INVENTORY_MOVEMENT_TYPE_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_ITEM_COST_HISTORY_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_ITEM_COST_HISTORY_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_ITEM_TYPE_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_ITEM_TYPE_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_ITEM_TYPE_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_LAYER_BALANCE_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_LAYER_BALANCE_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_LAYER_BALANCE_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_LAYER_VALUE_ADJUSTMENT_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_LAYER_VALUE_ADJUSTMENT_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_LOCATION_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_LOCATION_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_LOCATION_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_LOW_STOCK_ALERT_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_LOW_STOCK_ALERT_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_LOW_STOCK_ALERT_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_MATERIAL_REQUEST_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_MATERIAL_REQUEST_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_MATERIAL_REQUEST_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_MATERIAL_REQUEST_LINE_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_MATERIAL_REQUEST_LINE_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_MATERIAL_REQUEST_LINE_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_MATERIAL_REQUEST_STATUS_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_MATERIAL_REQUEST_STATUS_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_MATERIAL_REQUEST_STATUS_Update.sql" />
+    <Build Include="dbo\Stored Procedures\sp_MATERIAL_REQUEST_STATUS_HISTORY_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_MOVEMENT_COST_ALLOCATION_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_MOVEMENT_COST_ALLOCATION_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_ORG_UNIT_Insert.sql" />
+    <Build Include="dbo\Stored Procedures\sp_ORG_UNIT_Select.sql" />
+    <Build Include="dbo\Stored Procedures\sp_ORG_UNIT_Update.sql" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,6 @@
+﻿CREATE TABLE [dbo].[REQUEST_STATUS] (
+    [status_code] VARCHAR (30)  NOT NULL,
+    [label]       VARCHAR (100) NOT NULL,
+    CONSTRAINT [PK_REQUEST_STATUS] PRIMARY KEY CLUSTERED ([status_code] ASC)
+);
+
