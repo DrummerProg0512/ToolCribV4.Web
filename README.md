@@ -198,6 +198,8 @@ flowchart TD
 
 The models for `REQUEST`, `REQUEST_LINE`, `REQUEST_STATUS`, `REQUEST_STATUS_HISTORY`, and `SERIALIZED_TOOL` describe the corresponding stored procedures; they are distinct from the existing `MATERIAL_REQUEST` models. Select requests use the primary-key filter in preference to all other filters when it is supplied. Update requests represent full assignments, including nullable values, rather than patches; the procedures also enforce their own concurrency and submitted-request restrictions.
 
+The `STOCK_THRESHOLD`, `TOOL_CONDITION_ATTACHMENT`, and `TOOL_CONDITION_HISTORY` select models likewise use the primary-key filter in preference to other filters. The stock threshold and tool condition attachment updates are full assignments, not patches.
+
 The models use PascalCase while the procedures use snake_case. A future Dapper integration must explicitly map request properties to the actual SQL parameter names (for example, `RequestID` to `@request_id`); passing a request object directly does not perform that mapping. For result columns, enable Dapper's `DefaultTypeMap.MatchNamesWithUnderscores` or supply equivalent explicit mappings. Configure output parameters separately, including their SQL types, sizes, and directions.
 
 The `REQUEST` and `SERIALIZED_TOOL` history triggers require an active `actor_user_id` in SQL session context for inserts and for changes to status or condition, respectively. A future data-access layer must set it on the same connection; the optional history context values are defined by the triggers. The models do not establish this context.
