@@ -200,6 +200,8 @@ The models for `REQUEST`, `REQUEST_LINE`, `REQUEST_STATUS`, `REQUEST_STATUS_HIST
 
 The `STOCK_THRESHOLD`, `TOOL_CONDITION_ATTACHMENT`, and `TOOL_CONDITION_HISTORY` select models likewise use the primary-key filter in preference to other filters. The stock threshold and tool condition attachment updates are full assignments, not patches.
 
+The `VENDOR_ADDRESS` select procedure ignores all other filters when `AddressID` is supplied. Its update is a full assignment: null optional address fields clear the stored values. The `USER_ROLE` select applies both supplied filters, and its update identifies the existing row by `UserID` and `RoleID` and assigns `NewRoleID`.
+
 The models use PascalCase while the procedures use snake_case. A future Dapper integration must explicitly map request properties to the actual SQL parameter names (for example, `RequestID` to `@request_id`); passing a request object directly does not perform that mapping. For result columns, enable Dapper's `DefaultTypeMap.MatchNamesWithUnderscores` or supply equivalent explicit mappings. Configure output parameters separately, including their SQL types, sizes, and directions.
 
 The `REQUEST` and `SERIALIZED_TOOL` history triggers require an active `actor_user_id` in SQL session context for inserts and for changes to status or condition, respectively. A future data-access layer must set it on the same connection; the optional history context values are defined by the triggers. The models do not establish this context.

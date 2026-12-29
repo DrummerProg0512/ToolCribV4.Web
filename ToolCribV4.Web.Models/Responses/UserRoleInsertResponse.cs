@@ -1,0 +1,5 @@
+namespace ToolCribV4.Web.Models.Responses;
+
+public sealed class UserRoleInsertResponse : BaseResponse
+{
+}
